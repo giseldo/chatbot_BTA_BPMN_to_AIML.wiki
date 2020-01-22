@@ -9,6 +9,7 @@ Os componentes BPMN  utilizados foram:
 ![start_event](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/start_event.png)
 
 Quando o usuário entrar com o texto “quero comprar uma pizza” o bot ­irá iniciar o fluxo e seguir para o próximo símbolo.
+Pode ser utilizado o caractere especial * para fazer um casamento de padrão mais abrangente.
 
 # Gateway de decisão
 
