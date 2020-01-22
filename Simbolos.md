@@ -18,5 +18,5 @@ Quando chegar nesse símbolo o bot responde ao usuário o que estiver dentro da 
 
 # Evento de Fim
 
-![End Event](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/end_event.png)
+![End Event](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/end_event.PNG)
 
