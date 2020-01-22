@@ -1,0 +1,2 @@
+- não coleque caracteres especiais no nome da variável
+- sempre coloque um inicio e um fim do fluxo
