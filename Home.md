@@ -68,11 +68,3 @@ $python.exe client_web.py  (recomendo o pycharm)
 - Faça um diagrama bpmn no site http://bpmn.io ou no [Bizagi Modeler](https://www.bizagi.com/pt)
 - Carregue o diagrama no seu chatbot.
 
-
-![tela do chatbot](./tela_chatbot.png)
-
-Exemplo de diagrama
-
-![Diagrama BPM](./viewer.png)
-
-
