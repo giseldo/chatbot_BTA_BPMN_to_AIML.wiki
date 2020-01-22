@@ -12,7 +12,7 @@ Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e a
 
 # Gateway de decisão com variável
 
-![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_variavel.png)
+![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_variavel.PNG)
 
 Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e aguarda uma resposta do usuário.
 
