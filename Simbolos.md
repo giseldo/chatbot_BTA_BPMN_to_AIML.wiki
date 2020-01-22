@@ -1,4 +1,8 @@
-Os componentes utilizados são: o evento de ínicio, o gateway de decisão, a atividade e o símbolo de fim.
+Os componentes BPMN  utilizados foram: 
+- o evento de início 
+- o gateway de decisão 
+- a atividade 
+- o símbolo de fim.
 
 # Evento de início
 
