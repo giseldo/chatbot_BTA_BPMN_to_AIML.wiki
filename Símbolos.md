@@ -1,4 +1,7 @@
+
+
 Os componentes BPMN  utilizados foram: 
+
 - o evento de início 
 - o gateway de decisão 
 - a atividade 
