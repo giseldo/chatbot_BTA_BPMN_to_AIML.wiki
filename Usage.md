@@ -1,5 +1,5 @@
 
-- Make a BPMN diagram following using only the suportede [simbols](https://github.com/giseldo/chatbot_BTA_BPMN_to_AIML/wiki/Símbolos). 
+- Make a BPMN diagram using only the suported [simbols](https://github.com/giseldo/chatbot_BTA_BPMN_to_AIML/wiki/Símbolos). 
 For this purpose you can use [bpmn.io](http://bpmn.io) or [Bizagi Modeler](https://www.bizagi.com/pt). This project don't have a BPMN Modeler bundled.
 
 - Download (or save) the BPMN file that you have created in a folder in your computer.
