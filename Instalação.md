@@ -1,0 +1,7 @@
+## Installation
+
+$ git clone https://github.com/giseldo/chatbot_ari_bpmn_to_aiml.git 
+
+$ pip install -r requirements
+
+$ python.exe client_web.py  (pycharm recomended, use virtualenv also)
