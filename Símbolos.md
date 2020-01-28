@@ -13,18 +13,19 @@ Pode ser utilizado o caractere especial * para fazer um casamento de padrão mai
 
 # Gateway de decisão
 
+## Gateway de decisão simples
+
 ![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway.png)
 
 Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e aguarda uma resposta do usuário e salva na varável informada no comentário para ser utilizada em outra atividade ou 
 
-# Gateway de decisão com variável
+## Gateway de decisão com variável
 
 ![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_variavel.PNG)
 
 Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e aguarda uma resposta do usuário.
 
-
-# Gateway de decisão para bypass
+## Gateway de decisão para bypass
 
 ![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_bypass.PNG)
 
@@ -32,11 +33,13 @@ Quando chegar nesse símbolo o bot segue o fluxo na tela a partir do valor da va
 
 # Atividade 
 
+## Atividade Simples
+
 ![Atividade](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/task.png)
 
 Quando chegar nesse símbolo o bot responde ao usuário o que estiver dentro da task.
 
-# Atividade com variavel
+## Atividade com variavel
 
 ![Atividade](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/task_variavel.png)
 
