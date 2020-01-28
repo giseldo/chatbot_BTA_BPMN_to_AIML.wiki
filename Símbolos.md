@@ -23,6 +23,13 @@ Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e a
 
 Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e aguarda uma resposta do usuário.
 
+
+# Gateway de decisão para bypass
+
+![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_bypass.PNG)
+
+Quando chegar nesse símbolo o bot segue o fluxo na tela a partir do valor da variável conteúdo do componente e aguarda uma resposta do usuário.
+
 # Atividade 
 
 ![Atividade](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/task.png)
