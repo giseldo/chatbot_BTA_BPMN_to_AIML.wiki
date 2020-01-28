@@ -12,15 +12,6 @@ One result found was a faster speed to draw the dialog flows of a chatbot in BPM
 Another result was to allow people who don't know AIML to write the dialogue flows for their chatbots.
 Indirectly it is expected to spread the use of chatbots that are AIML based to an increasing number of people.
 
-## Restriction and premisse
-
-The BPMN Elements that can be used are: Start Event, End Event, Task and Gateway.
-
-Start_Event and Gateway are elements that wait for the user do a input. Task and End_event are the output of the bot.
-
-Also you can save the response of the user for later. For this use a comment in the gateway with the character $ in the start of the variable name. example: $varname). 
-Later you can use the $varname in task example: "you selected $varname" (don't use wildcards in the variable name).
-
 ## Screens
 
 ### Chatbot 
