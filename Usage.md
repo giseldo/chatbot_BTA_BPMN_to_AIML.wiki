@@ -1,4 +1,3 @@
-## Usage
 
 - Make a BPMN diagram following the restrictions and premises below. 
 For this purpose you can use [bpmn.io](http://bpmn.io) or [Bizagi Modeler](https://www.bizagi.com/pt). This project don't have a BPMN Modeler bundled.
