@@ -1,70 +1,75 @@
-## Título
-Ari: um chatbot em AIML com fluxo de dialogo escrito em BPMN.
+## BPMN to AIML. Draw a dialogue flow using BPMN for use in AIML chatbots.
 
-## Resumo
-Chatbots são programas de computador onde um ser humano conversa 
-com o programa utilizando linguagem natural.
-Existem diversas tecnologias associadas a construção de 
-chatterbots  uma que se destaca é o AIML.
-Desenhar fluxos em AIML é trabalhoso e por vezes 
-não intuitivo devido a características intrínsecas do XML e do AIML.
-Construir fluxos utilizando uma linguagem visual é intuitivo. 
-Existe uma linguagem que define os componentes visuais e
- a sua especificação em XML é utilizada para mapeamento de processos de negócio.
-É possível mapear a notação BPMN em AIML e aproveitar todos os recursos
-visuais oferecidos por uma linguagem de notação visual como o BPMN. 
-Foi desenvolvido um módulo em python que converte um diagrama 
-BPMN em AIML. Dois estudos de caso foram implementados, um que 
-fala sobre depressão e um que ensina ética. A conversão do fluxo de BPMN para AIML dura alguns segundos. Logo é possível construir vários fluxos. O resultado esperado é disseminar o uso de AIML por uma quantidade cada vez maior de pessoas.
+Chatbot (or [chatterbot](http://www.simonlaven.com/)) is a computer program where a human being talks to the program using natural language. 
+There are several technologies associated with the construction of chatterbots, one that stands out is [AIML](http://www.aiml.foundation/). AIML is a XML based language.
+Designing flows in AIML is laborious and sometimes not intuitive due to the intrinsic characteristics of XML and AIML.
+But building dialog flows using a visual language is much more intuitive.
+There is a language used for mapping business processes called [BPMN](http://www.bpmn.org/) that defines visual components.
+It is possible to convert BPMN notation to AIML and take advantage of all the visual features offered by this visual notation.
+To validate this hypothesis a python application was developed that converts a BPMN diagram to a AIML file.
+A case study was implemented where all the dialogues of a chatbot that talks about depression were mapped in BPMN and then converted in AIML, the AIML file was loaded into a AIML chatbot and was ready to be used.
+One result found was a faster speed to draw the dialog flows of a chatbot in BPMN than to write in AIML.
+Another result was to allow people who don't know AIML to write the dialogue flows for their chatbots.
+Indirectly it is expected to spread the use of chatbots that are AIML based to an increasing number of people.
 
-## Introdução
+## Usage
 
-Chatbots são programas de computador que conversam em linguagem natural com um ser humano.
+- Make a BPMN diagram following the restrictions and premises below. 
+For this purpose you can use [bpmn.io](http://bpmn.io) or [Bizagi Modeler](https://www.bizagi.com/pt). This project don't have a BPMN Modeler bundled.
 
-BPMN é uma linguagem para mapeamento de processos de negócio.
+- Download (or save) the BPMN file that you have created in a folder in your computer.
 
-O problema é que construir diagramas em AIML é difícil.
+- See some [Examples](https://github.com/giseldo/chatdepressao/tree/master/exemplos) if necessary.
 
-## Objetivo 
+- Load the BPMN file downloaded and convert it into a AIML File.  
+For this purpose this project come with a brand new BPMN to AIML converter and a AIML 2.0 chatbot (both are in the same project). 
+There is a button in this chatbot that load the BPMN diagram in memory, convert it into a AIML file, and load the AIML file in the chatbot Knowledge base. 
+This chatbot is based in a old code base of the excelent chatbot framework [program-y](https://github.com/keiffster/program-y). 
 
-### Principal
-Desenhar fluxos de diálogo em AIML a partir de diagramas BPMN para que a construção de chatbots
-seja mais intuitiva. 
+- You can acess the [Wiki](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki) of this project for more information.
 
-### Secundário
+## Restriction and premisse
 
-Desenvolver uma ferramenta para converter os fluxos diálogos.
-Desenvolver um chatbot como prova de conceito.
+The BPMN Elements that can be used are: Start Event, End Event, Task and Gateway.
 
-## Estudo de caso
+Start_Event and Gateway are elements that wait for the user do a input. Task and End_event are the output of the bot.
 
-Foi desenvolvido um estudo de caso sobre depressão baseado no trabalho de BECK onde todos os diálogos foram mapeados em BPMN.
+Also you can save the response of the user for later. For this use a comment in the gateway with the character $ in the start of the variable name. example: $varname). 
+Later you can use the $varname in task example: "you selected $varname" (don't use wildcards in the variable name).
 
-## Arquitetura
+## Installation
 
-Python 3.7, program-y, xml.etree.elementtree, aiml 2.0
+$ git clone https://github.com/giseldo/chatbot_ari_bpmn_to_aiml.git 
 
-## Resultados
+$ pip install -r requirements
 
-Usuários que conheciam e não conheciam AIML construiram fluxos de diálogo e os carregaram em um chatbot.
+$ python.exe client_web.py  (pycharm recomended, use virtualenv also)
 
-## Referências
+## Screens
 
-- TURING, ELIZA, ALICE, AIML, PROGRAM-Y
+### Chatbot 
 
-## Instalação
+![chatbot screen](screen_chatbot.png)
 
-- Baixe o projeto, instale as dependências e execute:
+### BPMN Diagram
 
-$git clone https://github.com/giseldo/chatbot_ari_bpmn_to_aiml.git 
+![BPMN DIAGRAM](./first.png)
 
-$pip install -r requirements
+### Dialog
 
-$python.exe client_web.py  (recomendo o pycharm)
+USER: I WANT A PIZZA
 
-## Próximos passos
+BOT: HI I AM THE PIZZA BOT
 
-- Veja alguns exemplos de diagrama em [Exemplos](https://github.com/giseldo/chatdepressao/tree/master/exemplos)
-- Faça um diagrama bpmn no site http://bpmn.io ou no [Bizagi Modeler](https://www.bizagi.com/pt)
-- Carregue o diagrama no seu chatbot.
+BOT: CAN I CONFIRM THIS DELIVERY TO YOUR HOUSE?
+
+USER: YES
+
+BOT: IT IS ON THE WAY
+
+BOT: THANK YOU FOR CHOOSE OUR PRODUCT
+
+
+
+ 
 
