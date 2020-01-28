@@ -1,10 +1,7 @@
-
 - Make a BPMN diagram using only the suported [simbols](https://github.com/giseldo/chatbot_BTA_BPMN_to_AIML/wiki/Símbolos). 
-For this purpose you can use [bpmn.io](http://bpmn.io) or [Bizagi Modeler](https://www.bizagi.com/pt). This project don't have a BPMN Modeler bundled.
+For this purpose you can use [bpmn.io](http://bpmn.io) or [Bizagi Modeler](https://www.bizagi.com/pt). This project don't have a BPMN Modeler bundled. See some [Examples](https://github.com/giseldo/chatdepressao/tree/master/exemplos) if necessary.
 
 - Download (or save) the BPMN file that you have created in a folder in your computer.
-
-- See some [Examples](https://github.com/giseldo/chatdepressao/tree/master/exemplos) if necessary.
 
 - Load the BPMN file downloaded and convert it into a AIML File.  
 For this purpose this project come with a brand new BPMN to AIML converter and a AIML 2.0 chatbot (both are in the same project). 
