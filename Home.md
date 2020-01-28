@@ -12,6 +12,8 @@ One result found was a faster speed to draw the dialog flows of a chatbot in BPM
 Another result was to allow people who don't know AIML to write the dialogue flows for their chatbots.
 Indirectly it is expected to spread the use of chatbots that are AIML based to an increasing number of people.
 
+This project is a BPMN to AIML converter and a AIML 2.0 chatbot (both are in the same project). There is a button in the chatbot that loads the BPMN diagram in memory, convert it into a AIML file and load the AIML file in the chatbot Knowledge base.
+
 ## Screens
 
 ### Chatbot 
@@ -35,8 +37,3 @@ USER: YES
 BOT: IT IS ON THE WAY
 
 BOT: THANK YOU FOR CHOOSE OUR PRODUCT
-
-
-
- 
-
