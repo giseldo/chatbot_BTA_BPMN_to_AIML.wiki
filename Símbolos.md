@@ -21,13 +21,13 @@ Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e a
 
 ## Gateway de decisão com variável
 
-![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_variavel.PNG)
+![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_variavel.png)
 
 Quando chegar nesse símbolo o bot imprime na tela o conteúdo do componente e aguarda uma resposta do usuário.
 
 ## Gateway de decisão para bypass
 
-![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_bypass.PNG)
+![gateway_decisao](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/gateway_bypass.png)
 
 Quando chegar nesse símbolo o bot segue o fluxo na tela a partir do valor da variável conteúdo do componente e aguarda uma resposta do usuário.
 
@@ -47,5 +47,5 @@ Quando chegar nesse símbolo o bot responde ao usuário o que estiver dentro da 
 
 # Evento de Fim
 
-![End Event](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/end_event.PNG)
+![End Event](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/simbolos/end_event.png)
 
