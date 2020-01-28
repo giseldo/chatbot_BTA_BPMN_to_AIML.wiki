@@ -1,2 +1,2 @@
-- HOME(https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/home)
+- [HOME](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/home)
 - [SIMBOLOS](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/S%C3%ADmbolos)
