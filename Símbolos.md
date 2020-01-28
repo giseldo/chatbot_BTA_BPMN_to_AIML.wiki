@@ -1,11 +1,17 @@
+Componentes utilizados pelo BTA - BPMN to AIML.
 
-
-Os componentes BPMN  utilizados foram: 
+Os principais componentes BPMN suportados pelo BTA para mapear um fluxo de diálogo são: 
 
 - o evento de início 
-- o gateway de decisão 
-- a atividade 
+- o gateway (aqui no BTA eles foram classificados em 3 tipos: gateway simples, gateway com variável na anotação, gateway para bypass)
+- a atividade.
 - o evento de fim.
+
+O evento de início e o gateway simples esperam o usuário digitar alguma coisa para seguir o fluxo.
+
+A atividade e o evento e fim são as respostas do chatbot, eles são o texto que será exibido para o usuário.
+
+Also you can save the response of the user for later. For this use a comment in the gateway with the character $ in the start of the variable name. example: $varname). Later you can use the $varname in task example: "you selected $varname" (don't use wildcards in the variable name).
 
 # Evento de início
 
