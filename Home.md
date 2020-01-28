@@ -41,11 +41,11 @@ Later you can use the $varname in task example: "you selected $varname" (don't u
 
 ### Chatbot 
 
-![chatbot screen](screen_chatbot.png)
+![chatbot screen](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/screen_chatbot.png)
 
 ### BPMN Diagram
 
-![BPMN DIAGRAM](./first.png)
+![BPMN DIAGRAM](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/first.png)
 
 ### Dialog
 
