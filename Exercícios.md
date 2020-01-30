@@ -1,5 +1,3 @@
-# Exercícios.
-
 ## Pizzaria
 
 Construa um chatbot para uma pizzaria. O chatbot será responsável por vender uma pizza. 
@@ -30,7 +28,25 @@ Ao final informe as opções escolhidas com uma mensagem informando que o pedido
 
 ## Empresa de Turismo
 
+Este chatbot deve ser utilizado por uma empresa de turismo para vender um pacote turístico
 
+Verifique com o usuário quais das cidades disponíveis ele quer viajar (maceio, aracaju ou fortaleza)
+
+Se ele for para maceio: 
+  - verifique se ele já conhece as belezas naturais da cidade.
+  - sugira os dois pacotes (nove ilhas e orla de alagoas)
+
+Se ele for a aracaju:
+ - verifique com o usuário quais dos dois passeios disponíveis serão escolhidos. existem duisponíveis um na passarela do carangueijo e outro na orla de aracaju.
+ - informe que somente existe passagem de ônibus e verifique se mesmo assim ele quer continuar
+
+Caso ele deseje ir a fortaleza:
+ - informe que o único pacote são as falasias cearenses.
+ - verifique se ele irá de ônibus ou de avião para o ceará
+
+Verifique a forma de pagamento cartão ou débito em todas as opções.
+
+Ao final informe as opções escolhidas com uma mensagem informando que o pedido está sendo processado.
 
 ## Banco Financeiro
 
