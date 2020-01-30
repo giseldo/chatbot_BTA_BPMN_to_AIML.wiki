@@ -1,3 +1,5 @@
+To be translated.
+
 Componentes utilizados pelo BTA - BPMN to AIML.
 
 Os principais componentes BPMN suportados pelo BTA para mapear um fluxo de diálogo são: 
