@@ -16,7 +16,7 @@ complete chat robot in AIML:
 
 ***
 
-<aiml>
+\<aiml\>
 <category>
 <pattern>*</pattern>
 <template> Hello! </template>
