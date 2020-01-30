@@ -14,17 +14,13 @@ A botmaster is the master of a chatbot, he or she creates or modifies a chatbot 
 If you can write HTML, you can write AIML (Artificial Intelligence Markup Language). Here is an example of a simple but
 complete chat robot in AIML: 
 
-***
-
 \<aiml\>
-<category>
-<pattern>*</pattern>
-<template> Hello! </template>
-</category>
-</aiml>
+\<category\>
+\<pattern\>*\</pattern\>
+\<template\> Hello! \</template\>
+\</category\>
+\</aiml\>
 
-***
-
-The <category> tag indicates an AIML category, the basic unit of chatbot knowledge. The category has a <pattern>
+The \<category\> tag indicates an AIML category, the basic unit of chatbot knowledge. The category has a <pattern>
 and a <template>. The pattern in this case is the wild-card symbol '*' that matches any input. The template is just the text "Hello!" As you may have guessed, this simple chat robot just responds by saying "Hello!" to any input.
-You can get stared with AIML knowing just the three tags <category>, <pattern> and <template>. (wallace, 2000)
+You can get stared with AIML knowing just the three tags \<category\>, \<pattern\> and \<template\>. (wallace, 2000)
