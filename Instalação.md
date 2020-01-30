@@ -8,4 +8,4 @@ $ python.exe client_web.py (pycharm recomended, use virtualenv also)
 
 ## Run as service (not a production enviroment, for tests purpose only)
 
-There are a instance of the chatbot already configurated for tests available at the adress https://chatbotari.herokuapp.com/
+There is a instance of the chatbot already configurated for tests available at the adress https://chatbotari.herokuapp.com/
