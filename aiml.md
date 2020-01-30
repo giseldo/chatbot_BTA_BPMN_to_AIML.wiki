@@ -15,10 +15,15 @@ If you can write HTML, you can write AIML (Artificial Intelligence Markup Langua
 complete chat robot in AIML: 
 
 \<aiml\>
+
 \<category\>
+
 \<pattern\>*\</pattern\>
+
 \<template\> Hello! \</template\>
+
 \</category\>
+
 \</aiml\>
 
 The \<category\> tag indicates an AIML category, the basic unit of chatbot knowledge. The category has a <pattern>
