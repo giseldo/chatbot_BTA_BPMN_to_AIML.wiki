@@ -1,5 +1,3 @@
-## AIML
-
 AIML (Artificial Intelligence Markup Language) is an XML specification for programming chatbots. The emphasis
 in the language design is minimalism. The simplicity of AIML makes it easy for non-programmers, especially those who already know HTML, to get started writing chat robots. (wallace, 2000)
 
