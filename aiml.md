@@ -22,4 +22,4 @@ complete chat robot in AIML:
 The <category> tag indicates an AIML category, the basic unit of chatbot knowledge. The category has a <pattern>
 and a <template>. The pattern in this case is the wild-card symbol '*' that matches any input. The template is just the text "Hello!" As you may have guessed, this simple chat robot just responds by saying "Hello!" to any input.
 You can get stared with AIML knowing just the three tags <category>, <pattern> and <template>; much like you may have
-started with HTML knowing only <a>, <img> and <h1>. (wallace, 2000)
+started with HTML knowing only <a>, <img> and <h1>.(wallace, 2000)
