@@ -2,11 +2,12 @@ TO BE TRANSLATED
 
 Aqui estão exemplos de uso:
 
-# Diagrama Simples
+# Exemplo de um fluxo Simples
+## Diagrama BPMN
 
 [![inicio](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)
 
-## Exemplo de diálogo após carregar o diagrama no chatbot
+## Diálogo após carregar o diagrama no chatbot
 
 user: quero comprar uma pizza
 
@@ -20,11 +21,13 @@ bot: que bom que você escolheu massa pan
 
 bot: fluxo finalizado
 
-## Diagrama com variável no gateway e leitura na atividade]
+## Exemplo com variável no gateway e leitura na atividade
+
+## Diagrama
 
 [![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)
 
-## Exemplo de diálogo após carregar o diagrama no chatbot
+## Diálogo após carregar o diagrama no chatbot
 
 user: quero comprar
 
