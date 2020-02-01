@@ -1,6 +1,7 @@
 ## Pizzaria
 
-* Construa um chatbot para uma pizzaria. O chatbot será responsável por vender uma pizza. 
+Construa um chatbot para uma pizzaria. O chatbot será responsável por vender uma pizza. 
+
 * Verifique com o usuário qual o o tipo de massa desejado da pizza (pan ou fina).
 * Verifique o recheio (queijo, calabresa ou bacon)
 * Se o usuário escolheu massa pan verifique qual o recheio da borda (gorgonzola ou cheddar)
