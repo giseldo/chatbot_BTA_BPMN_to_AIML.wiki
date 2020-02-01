@@ -4,7 +4,7 @@ Aqui estão exemplos de uso:
 
 # INÍCIO - Diagrama Simples
 
-[![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)
+[![inicio](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)
 
 ## Exemplo de diálogo após carregar o diagrama no chatbot
 
@@ -20,9 +20,26 @@ bot: que bom que você escolheu massa pan
 
 bot: fluxo finalizado
 
+## [VARIÁVEL NO GATEWAY E LEITURA NA ATIVIDADE]
 
+[![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)
 
-- [VARIÁVEL NO GATEWAY E LEITURA NA ATIVIDADE](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/variavel)
+## Exemplo de diálogo após carregar o diagrama no chatbot
+
+user: quero comprar
+
+bot: que bom que você escolheu o nosso produto. responda as perguntas
+
+bot: qual a massa? pan ou fina?
+
+user: pan
+
+bot: que bom que você escolheu massa pan
+
+bot: você escolheu a massa pan
+
+bot: fim do fluxo
+
 
 - [VARIÁVEL NO GATEWAY E BY PASS EM OUTRO GATEWAY](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/variavel_gateway)
 
