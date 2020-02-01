@@ -1,5 +1,5 @@
 Estas são a limitações atuais do conversor.
 
-- não coleque caracteres especiais no nome da variável.
-- sempre coloque um inicio e um fim do fluxo.
-- use o chrome caso esteja utilizando o bpmn.io, o edge tem um bug na acentuação.
+- não coloque caracteres especiais no nome da variável.
+- sempre coloque um início e um fim do fluxo.
+- use o chrome caso esteja utilizando o bpmn.io, pois com o edge existe um problema na acentuação.
