@@ -2,7 +2,7 @@ TO BE TRANSLATED
 
 Aqui estão exemplos de uso:
 
-# INÍCIO - Diagrama Simples
+# Diagrama Simples
 
 [![inicio](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/inicio/viewer.png)
 
@@ -20,7 +20,7 @@ bot: que bom que você escolheu massa pan
 
 bot: fluxo finalizado
 
-## [VARIÁVEL NO GATEWAY E LEITURA NA ATIVIDADE]
+## Diagrama com variável no gateway e leitura na atividade]
 
 [![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)
 
