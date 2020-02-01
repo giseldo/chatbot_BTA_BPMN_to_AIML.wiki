@@ -22,7 +22,6 @@ bot: que bom que você escolheu massa pan
 bot: fluxo finalizado
 
 # Exemplo com variável no gateway e leitura na atividade
-
 ## Diagrama BPMN
 
 [![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)
@@ -43,8 +42,7 @@ bot: você escolheu a massa pan
 
 bot: fim do fluxo
 
-# Exemplo com Variável no gateway
-
+# Exemplo com variável no gateway e com gateway para by-pass.
 ## Diagrama BPMN
 
 [![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel_gateway/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel_gateway/viewer.png)
@@ -68,7 +66,5 @@ bot: voce escolheu pan
 bot: estamos acabando
 
 bot: fluxo finalizado
-
-- [VARIÁVEL NO GATEWAY E BY PASS EM OUTRO GATEWAY](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/variavel_gateway)
 
 - [BECK: LEVANTAR PERFIL](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/bpmn_bizagi)
