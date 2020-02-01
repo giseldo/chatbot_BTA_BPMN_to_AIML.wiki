@@ -1,3 +1,5 @@
+TO BE TRANSLATED
+
 Estas são a limitações atuais do conversor.
 
 - não coloque caracteres especiais no nome da variável.
