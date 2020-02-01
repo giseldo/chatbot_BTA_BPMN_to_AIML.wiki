@@ -4,7 +4,7 @@ Aqui estão exemplos de uso:
 
 # INÍCIO - Diagrama Simples
 
-[Diagrama Simples](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/inicio/viewer.png)
+[![Diagrama Simples](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/inicio/viewer.png)]
 
 ## Exemplo de diálogo após carregar o diagrama no chatbot
 
