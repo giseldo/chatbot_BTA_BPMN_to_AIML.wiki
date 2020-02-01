@@ -1,6 +1,6 @@
 - [HOME](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/home)
 - [USAGE](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/Usage)
-- [SIMBOLS](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/Simbols)
+- [SYMBOLS](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/Simbols)
 - [EXAMPLES](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/Examples)
 - [INSTALLATION](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/Instalação)
 - [AIML](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/wiki/aiml)
