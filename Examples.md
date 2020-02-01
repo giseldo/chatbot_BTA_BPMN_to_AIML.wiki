@@ -21,7 +21,7 @@ bot: que bom que você escolheu massa pan
 
 bot: fluxo finalizado
 
-## Exemplo com variável no gateway e leitura na atividade
+# Exemplo com variável no gateway e leitura na atividade
 
 ## Diagrama BPMN
 
