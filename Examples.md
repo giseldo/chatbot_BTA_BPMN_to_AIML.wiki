@@ -23,7 +23,7 @@ bot: fluxo finalizado
 
 ## Exemplo com variável no gateway e leitura na atividade
 
-## Diagrama
+## Diagrama BPMN
 
 [![viewer example screenshot](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)](https://raw.githubusercontent.com/giseldo/chatbot_BTA_BPMN_to_AIML/master/exemplos/variavel/viewer.png)
 
