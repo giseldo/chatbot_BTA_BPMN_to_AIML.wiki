@@ -60,4 +60,10 @@ Ao final informe o nome do correntista, se ele quis um empréstimo e se ele fez 
 
 ## Universidade
 
-Desenvolver um chatbot para uma universidade 
+Desenvolver um chatbot para realização de matricula em duas disciplinas eletivas.
+
+* O chatbot apresenta as duas disciplinas eletivas (Inteligência artificial  Avançado, Aprendizagem de Máquina)
+* Verificar se ele tem o pré-requisito introdução a programação para ambas as disciplinas.
+* Se ele escolher Inteligência artificial avançada necessário confirmar se ele cursou inteligência artificial.
+
+Ao final informe qual o nome da disciplina que ele se matriculou.
