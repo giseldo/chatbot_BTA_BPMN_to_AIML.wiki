@@ -1,9 +1,10 @@
+TO BE TRANSLATED
+
 Aqui estão exemplos de uso:
 
-- [INÍCIO](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/inicio)
-
 # INÍCIO - Diagrama Simples
-[![viewer example screenshot](./viewer.png)](https://cdn.statically.io/gh/giseldo/chatbot_ari_bpmn_to_aiml/f98a0965/exemplos/inicio/viewer.html)
+
+[![Diagrama Simples](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/tree/master/exemplos/inicio/viewer.png)]
 
 ## Exemplo de diálogo após carregar o diagrama no chatbot
 
