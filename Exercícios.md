@@ -66,4 +66,4 @@ Desenvolver um chatbot para realização de matricula em duas disciplinas eletiv
 * Verificar se ele tem o pré-requisito introdução a programação para ambas as disciplinas.
 * Se ele escolher Inteligência artificial avançada necessário confirmar se ele cursou inteligência artificial.
 
-Ao final informe qual o nome da disciplina que ele se matriculou.
+Ao final informe qual o nome das disciplina em que ele se matriculou.
