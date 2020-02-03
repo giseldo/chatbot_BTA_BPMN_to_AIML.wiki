@@ -18,11 +18,11 @@ This project is a BPMN to AIML converter and a AIML 2.0 chatbot (both are in the
 
 ### Chatbot 
 
-![chatbot screen](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/screen_chatbot.png)
+![chatbot screen](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/images/screen_chatbot.png)
 
 ### BPMN Diagram
 
-![BPMN DIAGRAM](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/first.png)
+![BPMN DIAGRAM](https://github.com/giseldo/chatbot_ari_bpmn_to_aiml/blob/master/images/first.png)
 
 ### Dialog
 
